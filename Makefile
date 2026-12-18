@@ -11,10 +11,11 @@
 # **************************************************************************** #
 
 NAME = libftprintf.a
+
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-SRCS = ft_printf.c ft_convert.c
+SRCS = ft_printf.c ft_print_numbers.c ft_print_utils.c
 OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
@@ -31,7 +32,6 @@ clean:
 fclean: clean
 	rm -f $(NAME)
 
-re: fclean
-	$(MAKE) all
+re: fclean all
 
 .PHONY: all clean fclean re
